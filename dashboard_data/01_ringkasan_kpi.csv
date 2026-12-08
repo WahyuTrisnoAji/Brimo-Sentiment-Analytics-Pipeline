@@ -1,0 +1,9 @@
+Metrik,Nilai_Angka,Nilai_Persen,Nilai_Teks
+Total Ulasan Terkumpul,50000.0,100.0,"50,000 ulasan"
+Total Ulasan Dianalisis,48061.0,96.1,"48,061 ulasan"
+Ulasan Netral Dihapus,1939.0,3.9,"1,939 ulasan (rating 3)"
+Sentimen Positif,38502.0,80.1,"38,502 ulasan"
+Sentimen Negatif,9559.0,19.9,"9,559 ulasan"
+Rata-rata Rating,4.18,,⭐ 4.18 / 5.0
+Rata-rata Rating (Data Asli),4.09,,⭐ 4.09 / 5.0
+Periode Data,,,Dec 2025 – Jun 2026

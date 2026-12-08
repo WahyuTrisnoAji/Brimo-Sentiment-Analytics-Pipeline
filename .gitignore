@@ -1,0 +1,46 @@
+# Dokumen administratif, pribadi, dan internal Kerja Praktik
+*.jpeg
+*.jpg
+LAPORAN*
+*.docx
+*.pdf
+
+# Data mentah (memuat PII nama_pengguna) dan CSV antara berukuran besar
+data/brimo_ulasan_raw*.csv
+data/brimo_preprocessed.csv
+data/brimo_skenario_a.csv
+data/brimo_skenario_b.csv
+
+# Artefak biner dan model besar (model_terbaik_klasik.pkl ~137 MB > batas 100 MB GitHub)
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.bin
+
+# Arsip duplikat
+*.zip
+*.rar
+*.7z
+
+# Skrip dan data proyek lain yang tidak terkait (SATUSEHAT / ABSA)
+*satusehat*
+*absa*
+data/satusehat*
+
+# Notebook downstream rekan tim dan draft diagram mentah
+notebook01f29ee1a3.ipynb
+kpkp.drawio
+
+# Cache Python, virtual environment, dan file editor/OS
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

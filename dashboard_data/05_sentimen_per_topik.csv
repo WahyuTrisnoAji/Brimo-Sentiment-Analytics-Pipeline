@@ -1,0 +1,11 @@
+﻿Topik,Negatif,Positif,Total,Pct_Negatif,Status
+Verifikasi Wajah / KTP,1261,269,1530,82.4,🔴 KRITIS
+Jaringan / Koneksi,1137,353,1490,76.3,🔴 KRITIS
+Error / Bug / Crash,733,235,968,75.7,🔴 KRITIS
+Login / Akses Akun,2941,1338,4279,68.7,🔴 KRITIS
+Saldo / Mutasi,955,441,1396,68.4,🔴 KRITIS
+QRIS,206,97,303,68.0,🔴 KRITIS
+Update / Instalasi,1163,583,1746,66.6,🔴 KRITIS
+Layar Putih / Blank,1044,640,1684,62.0,🔴 KRITIS
+UI / Tampilan,389,291,680,57.2,🔴 KRITIS
+Transfer / Transaksi,1340,4613,5953,22.5,🟢 BAIK
